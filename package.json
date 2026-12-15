@@ -1,0 +1,17 @@
+{
+  "name": "pzks",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@viz-js/viz": "^3.31.0",
+    "treeviz": "^3.0.1"
+  }
+}

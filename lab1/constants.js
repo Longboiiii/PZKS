@@ -1,0 +1,33 @@
+export { COLORS, TOKEN_TYPES, FSM_STATES, BINARY_OPERATORS, UNARY_OPERATORS };
+
+const COLORS = Object.freeze({
+  RESET: "\x1b[0m",
+  RED: "\x1b[31m",
+  GREEN: "\x1b[32m",
+  YELLOW: "\x1b[33m",
+  CYAN: "\x1b[36m",
+  BOLD: "\x1b[1m",
+});
+
+const TOKEN_TYPES = Object.freeze({
+  NUMBER: "NUMBER",
+  IDENTIFIER: "IDENTIFIER",
+  OPERATOR: "OPERATOR",
+  LPAREN: "LPAREN", 
+  RPAREN: "RPAREN",
+  COMMA: "COMMA",
+  UNKNOWN: "UNKNOWN",
+});
+
+const FSM_STATES = Object.freeze({
+  START: "START",
+  AFTER_UNARY: "AFTER_UNARY",
+  AFTER_OPERAND: "AFTER_OPERAND",
+  AFTER_OPERATOR: "AFTER_OPERATOR",
+  AFTER_LPAREN: "AFTER_LPAREN",
+  AFTER_FUNC_LPAREN: "AFTER_FUNC_LPAREN",
+  AFTER_COMMA: "AFTER_COMMA",
+});
+
+const BINARY_OPERATORS = new Set(["+", "-", "*", "/", "^"]);
+const UNARY_OPERATORS = new Set(["+", "-"]);
